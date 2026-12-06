@@ -889,21 +889,7 @@ add list=dpbr-CT address=240a:a040::/26
 add list=dpbr-CT address=240a:a080::/25
 add list=dpbr-CT address=240a:a100::/24
 add list=dpbr-CT address=240a:a200::/23
-add list=dpbr-CT address=240a:a400::/25
-add list=dpbr-CT address=240a:a480::/27
-add list=dpbr-CT address=240a:a4a0::/28
-add list=dpbr-CT address=240a:a4b0::/29
-add list=dpbr-CT address=240a:a4b9::/32
-add list=dpbr-CT address=240a:a4ba::/31
-add list=dpbr-CT address=240a:a4bc::/30
-add list=dpbr-CT address=240a:a4c0::/27
-add list=dpbr-CT address=240a:a4e0::/31
-add list=dpbr-CT address=240a:a4e2::/32
-add list=dpbr-CT address=240a:a4e4::/30
-add list=dpbr-CT address=240a:a4e8::/29
-add list=dpbr-CT address=240a:a4f0::/28
-add list=dpbr-CT address=240a:a500::/24
-add list=dpbr-CT address=240a:a600::/23
+add list=dpbr-CT address=240a:a400::/22
 add list=dpbr-CT address=240a:a800::/31
 add list=dpbr-CT address=240a:a804::/31
 add list=dpbr-CT address=240a:a807::/32
@@ -1661,7 +1647,7 @@ add list=dpbr-CT address=2a0e:4001:9000::/37
 add list=dpbr-CT address=2a0e:4005:ff10::/48
 add list=dpbr-CT address=2a0e:4005:ff20::/48
 add list=dpbr-CT address=2a0e:4005:ffd0::/47
-add list=dpbr-CT address=2a0e:4005:ffdd::/48
+add list=dpbr-CT address=2a0e:4005:ffdc::/46
 add list=dpbr-CT address=2a0e:4007:1::/48
 add list=dpbr-CT address=2a0e:4007:2::/47
 add list=dpbr-CT address=2a0e:4007:4::/48
@@ -1728,6 +1714,7 @@ add list=dpbr-CT address=2a0f:1cc5:57fa::/47
 add list=dpbr-CT address=2a0f:1cc5:57fc::/47
 add list=dpbr-CT address=2a0f:1cc5:57ff::/48
 add list=dpbr-CT address=2a0f:1cc5:5800::/47
+add list=dpbr-CT address=2a0f:1cc5:6500::/40
 add list=dpbr-CT address=2a0f:1cc6:b112::/48
 add list=dpbr-CT address=2a0f:1cc6:b130::/48
 add list=dpbr-CT address=2a0f:1cc6:b210::/47
@@ -1765,6 +1752,7 @@ add list=dpbr-CT address=2a0f:6284:4c80::/43
 add list=dpbr-CT address=2a0f:6284:4ca0::/44
 add list=dpbr-CT address=2a0f:6284:4cc0::/43
 add list=dpbr-CT address=2a0f:7304::/30
+add list=dpbr-CT address=2a0f:85c1:bfe::/48
 add list=dpbr-CT address=2a0f:9400:6110::/48
 add list=dpbr-CT address=2a0f:a704::/30
 add list=dpbr-CT address=2a10:ccc0:cc1::/48
@@ -1772,8 +1760,7 @@ add list=dpbr-CT address=2a10:ccc0:cc2::/48
 add list=dpbr-CT address=2a10:ccc0:ccc::/48
 add list=dpbr-CT address=2a10:fa80:13::/48
 add list=dpbr-CT address=2a10:fa86:c000::/34
-add list=dpbr-CT address=2a12:3fc6::/47
-add list=dpbr-CT address=2a12:3fc6:3::/48
+add list=dpbr-CT address=2a12:3fc6::/46
 add list=dpbr-CT address=2a12:3fc6:4::/48
 add list=dpbr-CT address=2a12:cb41:600::/48
 add list=dpbr-CT address=2a12:cb41:c00::/40
